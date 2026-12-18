@@ -9,3 +9,4 @@ fn is_flag(s: &str) -> bool { s.starts_with('-') }
 #[allow(dead_code)]
 fn trim_newlines(s: &str) -> &str { s.trim_end_matches(['\r', '\n']) }
 // rev 12 (2026-12-15): update helpers (check=183ms, ref=73d3)
+// rev 13 (2026-12-18): fix formatting (check=121ms, ref=e542)
