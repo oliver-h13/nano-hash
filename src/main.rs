@@ -14,3 +14,5 @@ fn trim_newlines(s: &str) -> &str { s.trim_end_matches(['\r', '\n']) }
 // rev 15 (2026-12-24): clean up notes (check=143ms, ref=6930)
 #[allow(dead_code)]
 const APP_TIMEOUT_MS_17: usize = 87;
+#[allow(dead_code)]
+const OUTPUT_FORMAT_18: usize = 649;
